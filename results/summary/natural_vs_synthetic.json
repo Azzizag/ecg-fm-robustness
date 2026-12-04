@@ -1,0 +1,47 @@
+{
+  "natural_drop": {
+    "baseline_P_s0": 0.009580418953014425,
+    "baseline_P_s1": 0.006612247625127798,
+    "baseline_P_s2": 0.010168464173063496,
+    "ecgfounder_P": 0.020033998466026937,
+    "ecgfounder_R": 0.023229375192108104,
+    "ecgfounder_aug_lam0.5_s0": 0.017718129116048753,
+    "ecgfounder_aug_lam0.5_s1": 0.017032497365729093,
+    "ecgfounder_aug_lam0.5_s2": 0.017787852516005898,
+    "ecgfounder_ccft_lam0.5_s0": 0.01770660234207644,
+    "ecgfounder_ccft_lam0.5_s1": 0.01607587576819791,
+    "ecgfounder_ccft_lam0.5_s2": 0.018690449027967904,
+    "ecgfounder_ccft_lam0_s0": 0.017703300472379113,
+    "ecgfounder_ccft_lam0_s1": 0.017260868790473616,
+    "ecgfounder_ccft_lam0_s2": 0.01837620845495147,
+    "ecgfounder_clean_lam0.5_s0": 0.01812062869922837,
+    "ecgfounder_clean_lam0.5_s1": 0.0168559149977614,
+    "ecgfounder_clean_lam0.5_s2": 0.01600005937257709,
+    "hubert_L3_P": 0.009112463032015183,
+    "hubert_L3_R": 0.009759101606725551,
+    "jepa_P": 0.01302432963147171,
+    "jepa_R": 0.011559984833932946
+  },
+  "h4_points": {
+    "baseline": {
+      "synthetic_rel_drop": 0.01661481284095682,
+      "natural_drop": 0.00878704358373524
+    },
+    "ecgfounder_P": {
+      "synthetic_rel_drop": 0.0379991719227343,
+      "natural_drop": 0.020033998466026937
+    },
+    "hubert_L3_P": {
+      "synthetic_rel_drop": 0.07214726432063938,
+      "natural_drop": 0.009112463032015183
+    },
+    "jepa_P": {
+      "synthetic_rel_drop": 0.02802257641658894,
+      "natural_drop": 0.01302432963147171
+    }
+  },
+  "spearman_rho": 0.39999999999999997,
+  "p": 0.6,
+  "n_models": 4,
+  "note": "one point per model (setting P, stage 1); descriptive only, n is tiny"
+}

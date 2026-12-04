@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# data and pretrained weights are downloaded separately
+data/
+fake/
+ECGFounder/
+ECG_JEPA/
+HuBERT-ECG/
+*.pt
+*.pth
+*.npy
+
+# run outputs (only results/summary is tracked)
+runs/
+logs/
+results/*
+!results/summary/

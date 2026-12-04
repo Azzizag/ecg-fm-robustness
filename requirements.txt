@@ -1,0 +1,13 @@
+numpy>=1.24
+scipy>=1.11
+pandas>=2.0
+scikit-learn>=1.3
+wfdb>=4.1
+neurokit2>=0.2.10
+biosppy>=2.1
+peakutils
+torch>=2.3
+transformers>=4.40,<4.50
+timm>=0.9
+einops
+pytest
